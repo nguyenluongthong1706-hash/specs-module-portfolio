@@ -1,11 +1,141 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nguyen Luong Thong | Profile</title>
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+    <link rel="stylesheet" href="./index.css">
 </head>
 <body>
-    <article class="title">portfolio</article>
+
+<header class="header">
+    <div class="container header-content">
+        <div class="logo">Thong.dev</div>
+
+        <nav class="nav" id="nav">
+            <a href="#home" class="nav-link active">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#skill" class="nav-link">Skills</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="menu-toggle" id="menuToggle">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </div>
+</header>
+
+<main>
+
+    <!-- HOME -->
+    <section id="home" class="section home">
+        <div class="container home-content">
+            <div class="home-text">
+                <h1>
+                    Hi, I'm <span>Nguyen Luong Thong</span><br>
+                    Backend Developer
+                </h1>
+                <p>
+                    Passionate about clean code, scalable backend systems
+                    and real-world problem solving.
+                </p>
+
+                <div class="socials">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="#"><i class="fa-brands fa-github"></i></a>
+                </div>
+            </div>
+
+            <div class="home-avatar">
+                <img src="./assets/avatar.jpg" alt="Avatar">
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+
+            <p class="about-text">
+                Final-year IT student at Passerelles Numériques Vietnam with a strong
+                foundation in programming logic. Experienced in building RESTful APIs,
+                working with databases, and following clean code principles.
+            </p>
+
+            <div class="about-info">
+                <div><i class="fa-solid fa-cake-candles"></i> 17/06/2003</div>
+                <div><i class="fa-solid fa-location-dot"></i> Da Nang, Viet Nam</div>
+                <div><i class="fa-solid fa-phone"></i> 0855 378 230</div>
+                <div><i class="fa-solid fa-envelope"></i> nguyenluongthong1706@gmail.com</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skill" class="section section-light">
+        <div class="container">
+            <h2 class="section-title">Skills</h2>
+
+            <div class="skills-grid">
+                <!-- Soft skills -->
+                <div class="skill-card">
+                    <h3>Soft Skills</h3>
+                    <ul>
+                        <li>Teamwork</li>
+                        <li>Problem Solving</li>
+                        <li>Critical Thinking</li>
+                        <li>Time Management</li>
+                        <li>Self Management</li>
+                    </ul>
+                </div>
+
+                <!-- Tech -->
+                <div class="skill-card">
+                    <h3>Technologies</h3>
+                    <div class="icon-grid">
+                        <span><i class="fa-brands fa-python"></i> Python</span>
+                        <span><i class="fa-brands fa-java"></i> Java</span>
+                        <span><i class="fa-brands fa-php"></i> Laravel</span>
+                        <span><i class="fa-brands fa-react"></i> React</span>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-card">
+                    <h3>Tools</h3>
+                    <div class="icon-grid">
+                        <span><i class="fa-solid fa-code"></i> VS Code</span>
+                        <span><i class="fa-solid fa-database"></i> MySQL</span>
+                        <span><i class="fa-brands fa-figma"></i> Figma</span>
+                        <span><i class="fa-solid fa-paper-plane"></i> Postman</span>
+                        <span><i class="fa-brands fa-jira"></i> Jira</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+        <div class="container">
+            <h2 class="section-title">Contact</h2>
+            <p class="contact-text">
+                Feel free to reach out for collaboration or internship opportunities.
+            </p>
+        </div>
+    </section>
+
+</main>
+
+<script src="./index.js"></script>
 </body>
 </html>
